@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venvDiplom/
+.env/
+
+# Logs
+logs/
+*.log
+
+# Temp files
+*.tmp
+
+# xml files
+*.xml
+
+# docx files
+*.docx
+
+# Zip files
+*.7z
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# some files
+files/parse_reuters.py
+
+# OS files
+.DS_Store
+Thumbs.db
+
+datasets/
